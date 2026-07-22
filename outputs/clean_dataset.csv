@@ -1,0 +1,101 @@
+Age,Gender,BloodPressure,EyePressure,VisionScore,Smoking,Diabetes,Diagnosis
+58,Male,98,18,0.55,Yes,Yes,Migraine
+61,Male,149,11,0.42,Yes,Yes,Migraine
+50,Male,120,27,0.65,No,No,No Migraine
+69,Male,115,23,0.6,Yes,Yes,Migraine
+66,Female,108,12,0.63,No,No,No Migraine
+56,Female,100,24,0.72,No,Yes,Migraine
+53,Female,141,28,0.52,Yes,Yes,Migraine
+60,Male,132,12,0.91,Yes,No,No Migraine
+35,Female,141,15,0.62,Yes,No,Migraine
+62,Male,116,27,0.84,Yes,No,Migraine
+42,Female,123,20,0.91,Yes,Yes,No Migraine
+70,Male,135,22,0.56,Yes,No,Migraine
+31,Female,145,24,0.49,Yes,Yes,Migraine
+65,Female,149,28,0.64,Yes,Yes,Migraine
+50,Female,106,11,0.92,Yes,Yes,Migraine
+68,Female,103,22,0.63,No,No,Migraine
+53,Male,109,27,0.85,No,Yes,Migraine
+36,Female,115,24,0.4,No,Yes,Migraine
+50,Male,133,26,0.77,Yes,No,Migraine
+66,Male,164,26,0.95,No,No,Migraine
+19,Male,141,19,0.54,Yes,Yes,Migraine
+23,Female,103,27,0.86,Yes,No,No Migraine
+53,Male,128,26,0.92,No,Yes,Migraine
+52,Male,134,22,1.0,No,No,No Migraine
+51,Female,110,17,0.53,No,Yes,Migraine
+55,Male,123,10,0.44,Yes,Yes,Migraine
+22,Male,137,12,0.71,No,No,No Migraine
+31,Male,155,17,0.87,No,Yes,No Migraine
+24,Male,150,21,0.65,No,Yes,No Migraine
+61,Male,102,22,0.84,Yes,Yes,Migraine
+30,Male,163,24,0.48,Yes,No,Migraine
+47,Male,104,24,0.88,Yes,Yes,Migraine
+59,Male,106,17,0.5,No,No,No Migraine
+31,Female,102,15,0.63,No,No,No Migraine
+68,Female,131,23,0.82,No,Yes,Migraine
+30,Female,122,11,0.75,Yes,No,No Migraine
+21,Male,156,26,0.95,Yes,Yes,Migraine
+50,Male,118,12,0.76,Yes,No,No Migraine
+25,Male,100,12,0.65,No,No,No Migraine
+31,Female,125,18,0.64,No,No,No Migraine
+38,Male,96,24,0.77,Yes,Yes,Migraine
+52,Male,159,18,0.48,No,Yes,Migraine
+33,Female,131,15,0.66,No,Yes,No Migraine
+60,Female,108,14,0.56,Yes,Yes,Migraine
+35,Female,121,20,0.52,No,No,No Migraine
+34,Male,106,23,0.9,Yes,Yes,Migraine
+39,Male,128,15,0.84,No,Yes,No Migraine
+25,Male,114,27,0.42,No,Yes,Migraine
+45,Male,100,19,0.62,Yes,No,No Migraine
+31,Male,108,21,0.87,No,Yes,No Migraine
+33,Male,117,23,0.41,No,No,No Migraine
+69,Male,129,15,0.87,Yes,No,No Migraine
+20,Female,123,16,0.89,No,No,No Migraine
+37,Male,123,10,0.8,No,No,No Migraine
+35,Male,130,21,0.78,No,No,No Migraine
+19,Male,128,15,0.75,No,Yes,No Migraine
+24,Female,139,20,0.66,Yes,No,No Migraine
+54,Male,127,11,0.83,Yes,Yes,Migraine
+41,Female,103,20,0.77,Yes,No,No Migraine
+50,Female,147,20,0.64,No,Yes,Migraine
+30,Female,143,15,0.77,No,No,No Migraine
+53,Male,133,19,0.53,No,No,No Migraine
+46,Female,122,26,0.68,Yes,Yes,Migraine
+36,Female,106,17,0.8,Yes,Yes,No Migraine
+27,Male,100,17,0.99,Yes,No,No Migraine
+44,Male,144,25,0.64,Yes,Yes,Migraine
+66,Male,149,17,0.51,No,Yes,Migraine
+53,Male,110,24,0.48,No,No,Migraine
+66,Female,159,23,0.9,No,Yes,Migraine
+65,Female,152,18,0.85,No,No,No Migraine
+58,Male,130,24,0.45,No,Yes,Migraine
+35,Female,135,27,0.45,Yes,Yes,Migraine
+42,Male,122,12,0.65,No,No,No Migraine
+44,Male,121,23,0.63,Yes,No,Migraine
+48,Male,140,19,0.85,No,Yes,No Migraine
+49,Male,129,23,0.69,No,No,No Migraine
+60,Female,116,24,0.95,Yes,No,Migraine
+55,Male,105,23,0.48,No,Yes,Migraine
+21,Female,143,20,0.53,No,No,No Migraine
+66,Female,130,23,0.55,Yes,No,Migraine
+19,Male,139,17,0.79,Yes,Yes,No Migraine
+33,Male,97,14,0.54,No,Yes,No Migraine
+54,Male,154,18,0.86,Yes,Yes,Migraine
+67,Male,134,13,0.75,No,No,No Migraine
+43,Male,104,28,0.81,Yes,Yes,Migraine
+62,Female,110,28,0.87,No,No,No Migraine
+60,Female,103,26,0.79,Yes,No,Migraine
+70,Female,108,23,0.98,No,Yes,Migraine
+45,Male,161,18,0.77,No,No,No Migraine
+45,Female,136,17,0.9,Yes,No,No Migraine
+46,Male,154,28,0.77,No,No,Migraine
+19,Female,136,15,0.69,No,No,No Migraine
+39,Female,130,27,0.41,Yes,Yes,Migraine
+33,Female,157,27,0.85,No,No,No Migraine
+46,Male,106,19,0.53,Yes,No,Migraine
+60,Female,155,27,0.72,No,No,Migraine
+40,Female,129,19,0.55,Yes,Yes,Migraine
+38,Male,163,15,0.51,No,No,No Migraine
+64,Female,107,16,0.58,No,Yes,Migraine
+37,Male,163,14,0.56,Yes,No,Migraine

@@ -1,0 +1,15 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 100 entries, 0 to 99
+Data columns (total 8 columns):
+ #   Column         Non-Null Count  Dtype  
+---  ------         --------------  -----  
+ 0   Age            100 non-null    int64  
+ 1   Gender         100 non-null    str    
+ 2   BloodPressure  100 non-null    int64  
+ 3   EyePressure    100 non-null    int64  
+ 4   VisionScore    100 non-null    float64
+ 5   Smoking        100 non-null    str    
+ 6   Diabetes       100 non-null    str    
+ 7   Diagnosis      100 non-null    str    
+dtypes: float64(1), int64(3), str(4)
+memory usage: 6.4 KB
